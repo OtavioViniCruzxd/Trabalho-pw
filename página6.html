@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logar</title>
+</head>
+    <style type="text/css">
+
+body {
+    background: #000000;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.form-container {
+    width: 400px;
+    margin: 60px auto;
+    padding: 50px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #222;
+    color: white;
+}
+
+form input:focus {
+    border-color: #000000;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: gray;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px gray;
+}
+
+    </style>
+<body>
+    
+    <div class="form-container">
+    <h2>Cadastro</h2>
+
+    <form action="página2.html" method="get">
+        <label for="nome">Nome:</label req>
+        <input type="text" required  placeholder="Digite seu nome">
+
+        <label for="email">Email:</label>
+        <input type="email" required  placeholder="Digite seu email">
+
+        <label for="senha">Senha:</label>
+        <input type="password" required  placeholder="Digite sua senha">
+
+        <label>Confirmar Senha</label>
+        <input type="password" required placeholder="Confirme sua senha">
+
+        <label>Telefone</label>
+        <input type="tel" required placeholder="Digite seu telefone">
+
+        <label>Data de Nascimento</label placeholder="Coloque sua data de Nascimento">
+        <input type="date" required>
+
+        <label>CPF</label>
+        <input type="text" maxlength="14" required placeholder="Insira seu cpf">
+
+        <label>Endereço</label>
+        <input type="text" required placeholder="Insira seu Endereço">
+
+        <label>Cidade</label>
+        <input type="text" required placeholder="Insira sua cidade">
+
+        <label>Estado</label>
+        <input type="text" required placeholder="Insira seu estado"> 
+
+        <label>CEP</label>
+        <input type="text" maxlength="9" required placeholder="Insira seu CEP">
+
+        <button type="submit">Cadastrar-se</button>
+    </form>
+</div>
+
+</body>
+</html>
